@@ -1,0 +1,6 @@
+pandas
+scikit-learn
+skops
+pytest
+streamlit
+seaborn

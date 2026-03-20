@@ -1,0 +1,20 @@
+2026-03-19 12:51:53 - INFO - Opción seleccionada por el usuario: 1
+2026-03-19 12:51:53 - INFO - Datos cargados correctamente
+2026-03-19 12:51:56 - INFO - Opción seleccionada por el usuario: 2
+2026-03-19 12:51:56 - INFO - Datos preprocesados correctamente y conjuntos train/test creados
+2026-03-19 12:51:57 - INFO - Opción seleccionada por el usuario: 
+2026-03-19 12:51:57 - WARNING - Opción inválida seleccionada: 
+2026-03-19 12:52:01 - INFO - Opción seleccionada por el usuario: 2
+2026-03-19 12:52:01 - INFO - Datos preprocesados correctamente y conjuntos train/test creados
+2026-03-19 12:52:06 - INFO - Opción seleccionada por el usuario: 3
+2026-03-19 12:52:06 - INFO - Modelos entrenados: ['Logistic Regression', 'Support Vector Machine', 'Decision Tree']
+2026-03-19 12:52:09 - INFO - Opción seleccionada por el usuario: 4
+2026-03-19 12:52:09 - INFO - Evaluación completada de todos los modelos
+2026-03-19 12:52:12 - INFO - Opción seleccionada por el usuario: 5
+2026-03-19 12:52:12 - INFO - Intentando guardar modelo SVM en: skopsModels/VectorMachine.skops
+2026-03-19 12:52:12 - INFO - Modelo SVM guardado correctamente en: skopsModels/VectorMachine.skops
+2026-03-19 12:52:16 - INFO - Opción seleccionada por el usuario: 6
+2026-03-19 12:53:04 - INFO - Intentando cargar modelo SVM desde: C:\Users\sienr\Documents\VINO\skopsModels\VectorMachine.skops
+2026-03-19 12:53:04 - INFO - Modelo cargado y evaluado correctamente desde: C:\Users\sienr\Documents\VINO\skopsModels\VectorMachine.skops
+2026-03-19 12:53:08 - INFO - Opción seleccionada por el usuario: 7
+2026-03-19 12:53:08 - INFO - Usuario ha salido del programa
